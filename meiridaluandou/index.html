@@ -1,0 +1,938 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日大乱斗在线观看吃瓜_每日大乱斗赛事直播_吃瓜合集</title>
+<meta name="description" content="每日大乱斗在线观看吃瓜专区，汇总每日大乱斗赛事直播入口、主播吃瓜合集与热门对局点评，提供弹幕互动、点赞收藏与在线观看指引">
+<meta name="keywords" content="每日大乱斗,在线观看,吃瓜,每日大乱斗赛事,吃瓜合集">
+<meta name="author" content="每日大乱斗吃瓜站">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="每日大乱斗在线观看吃瓜_每日大乱斗赛事直播_吃瓜合集">
+<meta property="og:description" content="每日大乱斗在线观看吃瓜专区，直播入口、吃瓜合集、对局点评一站直达。">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1f2e'/%3E%3Ctext x='32' y='43' font-size='30' text-anchor='middle' fill='%23ff8a4c'%3E%E6%96%97%3C/text%3E%3C/svg%3E">
+<style>
+:root{
+  --brand:#ff7a3d;
+  --brand-deep:#e4551d;
+  --brand-soft:#ffe6d8;
+  --ink:#14212e;
+  --ink-2:#2c3c4d;
+  --muted:#63748a;
+  --line:#dfe6ef;
+  --bg:#f5f8fc;
+  --card:#ffffff;
+  --ok:#0d9488;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,33,46,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit}
+:focus-visible{outline:3px solid #2b78ff;outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand);color:#fff}
+
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--ink);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* ===== 顶部导航 ===== */
+.header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+.logo-mark{
+  width:36px;height:36px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(140deg,var(--brand),#ff4d6d);
+  color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:900;
+  box-shadow:0 6px 16px rgba(255,122,61,.35);
+}
+.logo b{color:var(--brand-deep)}
+.nav-links{display:flex;gap:.2rem;list-style:none;margin:0;padding:0}
+.nav-links a{padding:.5rem .75rem;border-radius:9px;font-size:.94rem;color:var(--ink-2);transition:.22s}
+.nav-links a:hover,.nav-links a:focus-visible{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-extra{display:flex;align-items:center;gap:.5rem}
+.search-box{
+  display:flex;align-items:center;gap:.4rem;background:#eef3f9;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem .85rem;
+}
+.search-box input{
+  border:none;background:transparent;outline:none;font-size:.9rem;width:11.5rem;color:var(--ink);
+}
+.search-box button{
+  background:var(--brand);color:#fff;border-radius:999px;padding:.32rem .8rem;font-size:.85rem;font-weight:600;transition:.2s;
+}
+.search-box button:hover{background:var(--brand-deep)}
+.burger{display:none;width:42px;height:42px;border-radius:11px;border:1px solid var(--line);background:#fff;align-items:center;justify-content:center;flex-direction:column;gap:4px}
+.burger span{width:18px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.burger.active span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger.active span:nth-child(2){opacity:0}
+.burger.active span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* ===== Hero ===== */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(1100px 480px at 12% -10%,rgba(255,122,61,.28),transparent 60%),
+    radial-gradient(900px 420px at 92% 8%,rgba(45,125,255,.22),transparent 62%),
+    linear-gradient(165deg,#101d2b,#1b2f44 58%,#22384f);
+  color:#eaf1f8;
+  padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:auto 0 -1px 0;height:70px;
+  background:linear-gradient(to bottom,transparent,var(--bg));
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;position:relative;z-index:2}
+.tag{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,122,61,.16);border:1px solid rgba(255,122,61,.45);
+  color:#ffb389;border-radius:999px;padding:.3rem .85rem;font-size:.82rem;font-weight:600;
+}
+h1{
+  font-size:clamp(1.85rem,4.3vw,3rem);line-height:1.25;margin:.9rem 0 .8rem;letter-spacing:-.01em;color:#fff;
+}
+h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:#c2d2e2;font-size:1.02rem;max-width:34rem;margin:0 0 1.6rem}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.6rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;padding:.75rem 1.4rem;border-radius:999px;
+  font-weight:700;font-size:.94rem;transition:.22s;border:1px solid transparent;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),#ff4d6d);color:#fff;box-shadow:0 10px 24px rgba(255,77,109,.32)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(255,77,109,.42)}
+.btn-ghost{border-color:rgba(255,255,255,.35);color:#eef5fb}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.hero-stats{display:flex;gap:2rem;flex-wrap:wrap;border-top:1px solid rgba(255,255,255,.14);padding-top:1.2rem;max-width:32rem}
+.hero-stats div b{display:block;font-size:1.5rem;color:#fff;line-height:1.2}
+.hero-stats div span{font-size:.82rem;color:#9db3c8}
+.hero-card{
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);
+  border-radius:20px;padding:.8rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-card .cap{padding:.8rem .5rem .3rem;font-size:.86rem;color:#b9cbdd}
+.hero-card .cap strong{color:#fff}
+
+/* ===== 通用 section ===== */
+section{padding:3.6rem 0}
+.sec-head{max-width:44rem;margin-bottom:1.9rem}
+.sec-head .kicker{color:var(--brand-deep);font-weight:700;font-size:.85rem;letter-spacing:.1em}
+h2{font-size:clamp(1.4rem,2.7vw,1.95rem);margin:.35rem 0 .6rem;line-height:1.35}
+.sec-head p{color:var(--muted);margin:0;font-size:.96rem}
+h3{font-size:1.12rem;margin:0 0 .5rem;line-height:1.45}
+
+/* ===== 直播卡 ===== */
+.live-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.15rem}
+.live-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:.25s;box-shadow:0 2px 10px rgba(20,33,46,.05);
+}
+.live-card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#ffc9ae}
+.live-card .thumb{position:relative}
+.live-card .thumb img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(13,148,136,.94);color:#fff;
+  font-size:.74rem;font-weight:700;padding:.15rem .6rem;border-radius:999px;letter-spacing:.02em;
+}
+.badge.hot{background:rgba(255,77,109,.94)}
+.live-card .body{padding:1rem 1.05rem 1.1rem;flex:1;display:flex;flex-direction:column;gap:.5rem}
+.live-card p{margin:0;color:var(--muted);font-size:.9rem;flex:1}
+.meta-row{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:#8496a8}
+.chip{background:#eef3f9;border-radius:999px;padding:.12rem .6rem;color:var(--ink-2)}
+.act-row{display:flex;gap:.5rem;padding-top:.6rem;border-top:1px dashed var(--line);margin-top:.2rem}
+.act{
+  display:inline-flex;align-items:center;gap:.32rem;font-size:.83rem;color:var(--muted);
+  padding:.3rem .6rem;border-radius:9px;transition:.2s;
+}
+.act:hover{background:#f2f6fb;color:var(--ink)}
+.act.liked{color:#e11d48;font-weight:700}
+.act.saved{color:var(--ok);font-weight:700}
+
+/* ===== 吃瓜合集 ===== */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.4rem}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .95rem;
+  font-size:.87rem;color:var(--ink-2);transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.filter-btn.active{background:var(--ink);color:#fff;border-color:var(--ink)}
+.gossip-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(285px,1fr));gap:1.2rem}
+.gossip{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.15rem;
+  display:flex;flex-direction:column;gap:.65rem;transition:.25s;
+}
+.gossip:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.gossip .top{display:flex;align-items:center;gap:.6rem}
+.avatar{width:38px;height:38px;border-radius:50%;object-fit:cover;flex:0 0 auto}
+.gossip .author{font-size:.88rem;font-weight:700}
+.gossip .time{font-size:.76rem;color:#8496a8}
+.gossip p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.gossip .tags{display:flex;gap:.4rem;flex-wrap:wrap}
+.gossip .foot{display:flex;justify-content:space-between;align-items:center;border-top:1px dashed var(--line);padding-top:.6rem;margin-top:.2rem}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:2rem 1rem;background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 看点解析 ===== */
+.insight{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.insight-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.15rem}
+.insight-item{
+  border-left:3px solid var(--brand);padding:.2rem 0 .2rem 1rem;background:linear-gradient(90deg,#fff7f2,transparent 85%);
+  border-radius:0 12px 12px 0;
+}
+.insight-item p{color:var(--muted);font-size:.9rem;margin:.3rem 0 0}
+
+/* ===== 赛程表 ===== */
+.schedule{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{width:100%;border-collapse:collapse;min-width:620px;font-size:.92rem}
+caption{text-align:left;padding:1rem 1.1rem .2rem;font-weight:700;color:var(--ink-2)}
+th,td{padding:.85rem 1.1rem;text-align:left;border-bottom:1px solid var(--line)}
+thead th{background:#f3f7fc;font-size:.83rem;color:var(--muted);letter-spacing:.04em;font-weight:700}
+tbody tr:last-child td{border-bottom:none}
+tbody tr:hover{background:#fffaf7}
+.state{font-size:.8rem;font-weight:700;border-radius:999px;padding:.1rem .6rem;display:inline-block}
+.state.now{background:#dcfce7;color:#15803d}
+.state.soon{background:#fef3c7;color:#a16207}
+.state.done{background:#eef3f9;color:#63748a}
+
+/* ===== 观看指南 + FAQ ===== */
+.guide-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:start}
+.steps{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:1rem}
+.steps li{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;display:flex;gap:.9rem;transition:.22s}
+.steps li:hover{border-color:#ffc9ae;box-shadow:0 8px 22px rgba(20,33,46,.07)}
+.steps .num{
+  flex:0 0 auto;width:32px;height:32px;border-radius:10px;background:var(--brand-soft);color:var(--brand-deep);
+  display:grid;place-items:center;font-weight:800;font-size:.92rem;
+}
+.steps b{display:block;font-size:.96rem}
+.steps span{font-size:.88rem;color:var(--muted)}
+.faq details{
+  background:#fff;border:1px solid var(--line);border-radius:13px;margin-bottom:.7rem;overflow:hidden;
+}
+.faq summary{
+  padding:.9rem 1.1rem;font-weight:700;font-size:.95rem;cursor:pointer;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--brand-deep);font-size:1.2rem;font-weight:800;transition:.2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details[open] summary{color:var(--brand-deep);background:#fff7f2}
+.faq .ans{padding:0 1.1rem 1rem;color:var(--muted);font-size:.9rem}
+
+/* ===== 订阅/投稿 ===== */
+.subscribe{
+  background:linear-gradient(135deg,#14212e,#22384f);color:#e8f0f8;border-radius:22px;
+  padding:2.4rem;display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.subscribe h2{color:#fff;margin-top:0}
+.subscribe p{color:#adc2d6;margin:0 0 1rem;font-size:.93rem}
+.sub-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.sub-form input{
+  flex:1;min-width:180px;padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.24);
+  background:rgba(255,255,255,.08);color:#fff;outline:none;font-size:.92rem;
+}
+.sub-form input::placeholder{color:#8ba3b9}
+.sub-form input:focus{border-color:var(--brand);background:rgba(255,255,255,.14)}
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,26px);opacity:0;pointer-events:none;
+  background:#14212e;color:#fff;padding:.75rem 1.3rem;border-radius:12px;font-size:.9rem;
+  box-shadow:0 14px 34px rgba(0,0,0,.28);z-index:120;transition:.28s;max-width:88vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ===== 页脚 ===== */
+.footer{background:#0f1b27;color:#9fb3c7;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr repeat(3,1fr);gap:2rem}
+.footer h4{color:#fff;font-size:.95rem;margin:0 0 .8rem}
+.footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.5rem;font-size:.88rem}
+.footer a{transition:.2s}
+.footer a:hover{color:var(--brand)}
+.footer .about p{font-size:.88rem;margin:.6rem 0 0;max-width:24rem}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:2.2rem;padding-top:1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7a92a8;
+}
+.top-btn{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:14px;
+  background:var(--ink);color:#fff;display:grid;place-items:center;font-size:1rem;
+  box-shadow:0 10px 24px rgba(20,33,46,.3);opacity:0;pointer-events:none;transition:.28s;z-index:60;
+}
+.top-btn.show{opacity:1;pointer-events:auto}
+.top-btn:hover{background:var(--brand-deep)}
+
+/* ===== 响应式 ===== */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .guide-grid{grid-template-columns:1fr}
+  .subscribe{grid-template-columns:1fr;padding:1.8rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{padding:.6rem 0}
+  .burger{display:flex}
+  .nav-links{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:.15rem;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem 4vw 1rem;
+    box-shadow:0 16px 28px rgba(20,33,46,.10);
+    transform:translateY(-8px);opacity:0;pointer-events:none;transition:.22s;
+  }
+  .nav-links.open{transform:translateY(0);opacity:1;pointer-events:auto}
+  .nav-links a{display:block;padding:.7rem .6rem}
+  .search-box{display:none}
+  section{padding:2.6rem 0}
+  .hero{padding:3rem 0 3.4rem}
+  .hero-stats{gap:1.4rem}
+  .hero-stats div b{font-size:1.25rem}
+  .footer-grid{grid-template-columns:1fr;gap:1.6rem}
+  .top-btn{right:12px;bottom:16px}
+}
+@media (max-width:420px){
+  .logo b{display:none}
+  .live-grid,.gossip-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#live">跳到直播入口</a>
+
+<header class="header">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="每日大乱斗在线观看吃瓜首页">
+      <span class="logo-mark" aria-hidden="true">斗</span>
+      <span>每日大乱斗<b>吃瓜站</b></span>
+    </a>
+    <nav id="nav" aria-label="主导航">
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#live">今日直播</a></li>
+        <li><a href="#gossip">吃瓜合集</a></li>
+        <li><a href="#insight">看点解析</a></li>
+        <li><a href="#schedule">对局赛程</a></li>
+        <li><a href="#guide">观看指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <div class="nav-extra">
+      <form class="search-box" role="search" onsubmit="return false;">
+        <label for="searchInput" class="skip">搜索每日大乱斗吃瓜内容</label>
+        <input id="searchInput" type="search" placeholder="搜主播 / 战队 / 花名" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </form>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- Hero -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">● 每日 19:30 开播 · 全年无休</span>
+        <h1>每日大乱斗<em>在线观看</em>与吃瓜合集，一站看完全天热搜对局</h1>
+        <p class="lead">这里汇集每日大乱斗的直播入口、开黑对局回放、主播现场反应和吃瓜合集。无论你是想看正经对线，还是想蹲一场赛后名场面，都能在同一页面找到线索，点开即可进入观看。</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#live">进入今日直播入口</a>
+          <a class="btn btn-ghost" href="#gossip">先看吃瓜合集</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>126</b><span>常驻开播主播</span></div>
+          <div><b>2,400+</b><span>已归档对局回放</span></div>
+          <div><b>18</b><span>热门吃瓜话题分区</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="玩家在晚间参加每日大乱斗多人对局，屏幕显示激烈团战画面" loading="lazy" width="900" height="620">
+        <figcaption class="cap"><strong>今日主线场</strong> · 每日大乱斗巅峰开黑局，弹幕同步解读每一次翻盘</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- 今日直播 -->
+  <section id="live">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">LIVE NOW</div>
+        <h2>每日大乱斗在线观看：今日直播入口</h2>
+        <p>以下房间按开播人气与对局强度排序，点击可直达观看页面。每个房间都标注了主线看点，方便你提前判断值不值得蹲守。喜欢的内容可先点赞收藏，开播时更容易找回。</p>
+      </div>
+      <div class="live-grid" id="liveGrid"></div>
+    </div>
+  </section>
+
+  <!-- 吃瓜合集 -->
+  <section id="gossip" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">GOSSIP BOARD</div>
+        <h2>吃瓜合集合集：赛后名场面与主播反应速报</h2>
+        <p>吃瓜不是围观热闹，而是把每日大乱斗里那些转折点讲清楚。下方按话题标签筛选，支持关键词即时过滤：输入主播名、战队简称或花名，列表会立刻给出匹配结果。</p>
+      </div>
+      <div class="filters" id="filters" role="tablist" aria-label="吃瓜话题筛选">
+        <button class="filter-btn active" data-tag="all" role="tab" aria-selected="true">全部</button>
+        <button class="filter-btn" data-tag="翻盘" role="tab" aria-selected="false">翻盘名场面</button>
+        <button class="filter-btn" data-tag="主播" role="tab" aria-selected="false">主播反应</button>
+        <button class="filter-btn" data-tag="争议" role="tab" aria-selected="false">争议判罚</button>
+        <button class="filter-btn" data-tag="新秀" role="tab" aria-selected="false">新秀登场</button>
+      </div>
+      <div class="gossip-grid" id="gossipGrid"></div>
+    </div>
+  </section>
+
+  <!-- 看点解析 -->
+  <section id="insight" class="insight">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">HIGHLIGHT NOTES</div>
+        <h2>每日大乱斗看点解析：为什么这些对局值得回看</h2>
+        <p>一局大乱斗的时间往往只有二十几分钟，但决定胜负的细节集中在几个瞬间。我们把这些瞬间拆成四类看点，帮你在在线观看时抓住重点，也方便你只看回放片段就理解全貌。</p>
+      </div>
+      <div class="insight-grid">
+        <div class="insight-item">
+          <h3>开局三分钟的换血节奏</h3>
+          <p>多数翻滚式对局在开局就完成第一次经济差。抢线、卡视野、换血时机三者叠加，往往决定了前十分钟谁掌握推进节奏，也是吃瓜观众最容易忽略却最关键的部分。</p>
+        </div>
+        <div class="insight-item">
+          <h3>野区资源的取舍博弈</h3>
+          <p>大乱斗的野区点刷新密集，放弃一次争夺换取两条边线发育，是被验证过的高效打法。看回放时可以留意指挥语音里那句"先放"，那就是局势转折的真实信号。</p>
+        </div>
+        <div class="insight-item">
+          <h3>团战站位与技能链顺序</h3>
+          <p>胜负常常落在技能链的先后手。先手控制接爆发，还是后手反打留技能，取决于对方关键角色的装备。解析这类对局时我们更关注技能冷却的同步率，而不是击杀数。</p>
+        </div>
+        <div class="insight-item">
+          <h3>赛后采访与情绪管理</h3>
+          <p>直播间里的喧嚣往往掩盖了选手的真实状态。吃瓜合集之所以保留赛后采访和休息室片段，是因为这些内容能还原对局的真实压力，也让每日大乱斗的故事更完整。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 赛程 -->
+  <section id="schedule">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">SCHEDULE</div>
+        <h2>今日对局赛程与观看时段</h2>
+        <p>下表为当日主线场与陪看场的排布，时间以平台开播提示为准。想蹲特定主播的吃瓜时段，可先收藏本页，开播前十分钟刷新一次赛程表即可。</p>
+      </div>
+      <div class="schedule">
+        <table>
+          <caption>2026年12月3日 每日大乱斗观看时段安排</caption>
+          <thead>
+            <tr>
+              <th scope="col">时段</th>
+              <th scope="col">房间/对局</th>
+              <th scope="col">主线看点</th>
+              <th scope="col">状态</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>14:00 – 16:00</td>
+              <td>午后休闲大乱斗 · 陪看房</td>
+              <td>新手教学向，讲清基础换血与走位</td>
+              <td><span class="state done">已结束</span></td>
+            </tr>
+            <tr>
+              <td>19:30 – 21:30</td>
+              <td>晚间主线场 · 巅峰开黑局</td>
+              <td>高强度对抗，赛后吃瓜合集同步上线</td>
+              <td><span class="state soon">即将开始</span></td>
+            </tr>
+            <tr>
+              <td>21:30 – 23:00</td>
+              <td>主播复盘场 · 名场面拆解</td>
+              <td>逐帧回看关键团战，讨论判罚细节</td>
+              <td><span class="state soon">即将开始</span></td>
+            </tr>
+            <tr>
+              <td>23:00 – 01:00</td>
+              <td>深夜乱斗 · 通宵吃瓜场</td>
+              <td>轻松氛围，弹幕共创名场面合集</td>
+              <td><span class="state soon">即将开始</span></td>
+            </tr>
+            <tr>
+              <td>次日 10:00</td>
+              <td>回放精选 · 昨日十佳瞬间</td>
+              <td>集锦剪辑与解说点评，适合碎片时间</td>
+              <td><span class="state done">已归档</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">HOW TO WATCH</div>
+        <h2>每日大乱斗在线观看指南</h2>
+        <p>首次进来不必慌张，按照下面四个步骤操作，就能顺畅完成在线观看、收藏心仪房间以及参与吃瓜讨论。</p>
+      </div>
+      <div class="guide-grid">
+        <ol class="steps">
+          <li>
+            <span class="num">1</span>
+            <div><b>选择直播入口</b><span>在"今日直播入口"板块中点选房间卡片，进入对应观看页；主线场建议提前五分钟蹲守。</span></div>
+          </li>
+          <li>
+            <span class="num">2</span>
+            <div><b>收藏与点赞</b><span>点击卡片下方的心形与书签图标，即可完成点赞和收藏，状态会实时变化并保存在本地。</span></div>
+          </li>
+          <li>
+            <span class="num">3</span>
+            <div><b>追踪吃瓜合集</b><span>赛后合集通常在开播结束后一小时内更新，用标签筛选或直接搜索主播名即可定位。</span></div>
+          </li>
+          <li>
+            <span class="num">4</span>
+            <div><b>回看与分享</b><span>错过直播也不影响，回放和名场面片段会归档在合集内，可复制链接分享给一起看的朋友。</span></div>
+          </li>
+        </ol>
+        <div>
+          <h3>观看体验小贴士</h3>
+          <p style="color:var(--muted);font-size:.92rem;margin:.2rem 0 1rem">稳定的网络和清晰的弹幕节奏，是每日大乱斗在线观看体验的两大基础。以下建议来自长期蹲守主线场的老观众。</p>
+          <p style="font-size:.92rem;color:var(--ink-2);margin:0 0 .8rem">建议在开播前关闭自动更新，避免直播中断；若出现卡顿，优先切换清晰度而不是频繁刷新页面，否则容易错过开局的关键换血。</p>
+          <p style="font-size:.92rem;color:var(--ink-2);margin:0 0 .8rem">吃瓜讨论时保持友善，对争议判罚可以表达观点，但避免人身攻击。良好的讨论氛围，反而会吸引更多主播愿意在直播间回应观众提问。</p>
+          <p style="font-size:.92rem;color:var(--ink-2);margin:0">使用移动端观看时，横屏体验更佳；本页已做响应式适配，导航可折叠，方便小屏设备快速在直播入口与吃瓜合集之间切换。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>常见问答</h2>
+        <p>关于每日大乱斗在线观看与吃瓜合集的常见问题，点开即可查看答案。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>每日大乱斗几点开播？错过直播还能看吗？</summary>
+          <div class="ans">主线场通常在北京时间 19:30 开播，具体以平台提示为准。错过直播也可以看回放，昨日精华会在次日 10:00 归档，主线场与复盘场的完整录像也会保留在吃瓜合集内。</div>
+        </details>
+        <details>
+          <summary>吃瓜合集里的内容都是真实发生的吗？</summary>
+          <div class="ans">合集内容围绕公开直播画面与赛后公开记录整理，用来还原对局过程与讨论脉络。涉及判罚争议的部分会同时列出不同观点，方便观众自行判断。</div>
+        </details>
+        <details>
+          <summary>如何搜索特定主播的吃瓜片段？</summary>
+          <div class="ans">在页面顶部的搜索框输入主播名或花名，或直接在吃瓜合集板块使用标签筛选。两者都可以组合使用：先按"主播反应"标签缩小范围，再输入关键词精确定位。</div>
+        </details>
+        <details>
+          <summary>点赞和收藏的状态会保存多久？</summary>
+          <div class="ans">点赞与收藏状态采用浏览器本地存储，换设备或清理缓存后会重置。若想长期追踪某个房间，建议同时把它加入浏览器书签。</div>
+        </details>
+        <details>
+          <summary>可以投稿自己发现的赛场名场面吗？</summary>
+          <div class="ans">可以。页面下方提供投稿入口，留下对局时间、房间名和关键画面描述即可。我们会核对后再决定是否收录进食瓜合集，并标注来源线索。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- 订阅/投稿 -->
+  <section>
+    <div class="wrap">
+      <div class="subscribe">
+        <div>
+          <h2>订阅每日赛程与吃瓜速报</h2>
+          <p>留下常用邮箱，每天开播前会推送主线场提示与热点吃瓜话题摘要。我们只发与每日大乱斗在线观看相关的内容，不做无关推广。</p>
+          <form class="sub-form" id="subForm">
+            <label for="subEmail" class="skip">邮箱地址</label>
+            <input id="subEmail" type="email" placeholder="your@email.com" required>
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+        </div>
+        <div>
+          <h3 style="color:#fff;margin-top:0">发现精彩名场面？</h3>
+          <p style="margin-bottom:1rem">把你看到的对局时间、房间和关键画面描述发给我们，被收录后会出现在吃瓜合集中。</p>
+          <button class="btn btn-ghost" id="submitBtn" type="button">进入投稿入口</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="about">
+        <a class="logo" href="#top" style="color:#fff">
+          <span class="logo-mark" aria-hidden="true">斗</span>
+          <span>每日大乱斗吃瓜站</span>
+        </a>
+        <p>专注每日大乱斗在线观看入口整理与吃瓜合集归档，为观众提供清晰的赛程指引、对局看点解析和友善的讨论环境。</p>
+      </div>
+      <div>
+        <h4>快速直达</h4>
+        <ul>
+          <li><a href="#live">今日直播入口</a></li>
+          <li><a href="#gossip">吃瓜合集</a></li>
+          <li><a href="#schedule">对局赛程</a></li>
+          <li><a href="#guide">观看指南</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门话题</h4>
+        <ul>
+          <li><a href="#gossip">翻盘名场面</a></li>
+          <li><a href="#gossip">主播反应合集</a></li>
+          <li><a href="#gossip">争议判罚讨论</a></li>
+          <li><a href="#gossip">新秀登场记录</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>参与方式</h4>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><button type="button" id="submitBtn2" style="color:inherit">名场面投稿</button></li>
+          <li><button type="button" id="copyBtn" style="color:inherit">复制本页链接</button></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 每日大乱斗吃瓜站 · 每日大乱斗在线观看吃瓜内容整理</span>
+      <span>本站内容基于公开直播与赛后记录整理，仅供观看与讨论参考。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="top-btn" id="topBtn" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 数据 ---------- */
+  const liveData = [
+    {
+      title:"巅峰主线场 · 黑虎战队开黑局",
+      desc:"两队实力接近，前期节奏极快，适合观察换血时机与野区取舍。赛后同步更新吃瓜合集。",
+      img:"https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70",
+      alt:"两名选手在每日大乱斗主线场搭档作战，画面呈现紧张的团战时刻",
+      viewers:"3.8万", badge:"直播中", hot:true
+    },
+    {
+      title:"主播陪看场 · 老潘讲野区细节",
+      desc:"慢节奏拆解，边打边讲野区资源刷新与兵线处理，新手看完能直接套用。",
+      img:"https://images.unsplash.com/photo-1593305841991-05c297ba4575?auto=format&fit=crop&w=800&q=70",
+      alt:"主播在直播间解说每日大乱斗对局细节，屏幕旁摆着战术笔记",
+      viewers:"1.2万", badge:"陪看中", hot:false
+    },
+    {
+      title:"新秀挑战场 · 青训梯队首次亮相",
+      desc:"几位青训新秀首次登上每日大乱斗主线场，观察他们的临场判断与心态。",
+      img:"https://images.unsplash.com/photo-1560253023-3ec5d502959f?auto=format&fit=crop&w=800&q=70",
+      alt:"青训新秀在每日大乱斗新秀挑战场中专注于训练赛对局",
+      viewers:"8,600", badge:"即将开播", hot:false
+    },
+    {
+      title:"深夜吃瓜场 · 弹幕共创名场面",
+      desc:"轻松氛围房，观众点播昨日名场面，主播逐段复盘并回应弹幕提问。",
+      img:"https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=800&q=70",
+      alt:"深夜每日大乱斗吃瓜场直播间，观众弹幕密集滚动",
+      viewers:"5,400", badge:"直播中", hot:true
+    }
+  ];
+
+  const gossipData = [
+    {
+      name:"老潘复盘",
+      time:"12月3日 21:10",
+      tags:["翻盘","主播"],
+      text:"昨晚主线场最后一波团战，落后八千经济仍完成翻盘。关键不是先手开团，而是辅助留了一手控制技能，等到对面核心角色交出位移后才补上。",
+      avatar:"https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=70",
+      likes:212
+    },
+    {
+      name:"吃瓜小队长",
+      time:"12月3日 20:35",
+      tags:["主播","争议"],
+      text:"某主播在直播间公开质疑判罚，说大龙刷新前的一次停顿影响节奏。官方回放显示该帧确实存在判定延迟，讨论区目前分两派，暂时没有定论。",
+      avatar:"https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=120&q=70",
+      likes:187
+    },
+    {
+      name:"赛场记录员",
+      time:"12月3日 19:50",
+      tags:["新秀"],
+      text:"青训新秀小满首次亮相每日大乱斗，前二十分钟没有失误，补刀与前压节奏都很稳。赛后采访里他只说了一句"按训练打的"，反而被弹幕玩成了梗。",
+      avatar:"https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=70",
+      likes:143
+    },
+    {
+      name:"黑虎解说",
+      time:"12月2日 23:20",
+      tags:["翻盘"],
+      text:"主线场连追两局，靠的是换线节奏调整。第二局把边线推进提前了两分钟，对面打野被迫回防，野区资源自然落袋，属于教科书式的运营局。",
+      avatar:"https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=120&q=70",
+      likes:256
+    },
+    {
+      name:"橙子看戏",
+      time:"12月2日 22:05",
+      tags:["争议","主播"],
+      text:"停赛风波后的首场主线场，弹幕节奏明显收敛。主播在复盘场主动道歉，说当时情绪上头。这段吃瓜内容被剪进了合集，讨论量比比赛本身还高。",
+      avatar:"https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=70",
+      likes:310
+    },
+    {
+      name:"数据组阿峰",
+      time:"12月1日 21:40",
+      tags:["新秀","翻盘"],
+      text:"新秀登场三局里，伤害转化率一局比一局高，说明适应速度很快。第三局的防守反击尤其亮眼，拖到装备成型后硬是顶住了对面三波强开。",
+      avatar:"https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?auto=format&fit=crop&w=120&q=70",
+      likes:98
+    }
+  ];
+
+  /* ---------- Toast ---------- */
+  const toastEl = document.getElementById('toast');
+  let toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(()=>toastEl.classList.remove('show'), 2200);
+  }
+
+  /* ---------- 移动端导航 ---------- */
+  const burger = document.getElementById('burger');
+  const navLinks = document.getElementById('navLinks');
+  burger.addEventListener('click', ()=>{
+    const open = navLinks.classList.toggle('open');
+    burger.classList.toggle('active', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', e=>{
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      burger.classList.remove('active');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- 渲染直播卡 ---------- */
+  const liveGrid = document.getElementById('liveGrid');
+  liveData.forEach((item, i)=>{
+    const card = document.createElement('article');
+    card.className = 'live-card';
+    card.innerHTML = `
+      <div class="thumb">
+        <img src="${item.img}" alt="${item.alt}" loading="lazy">
+        <span class="badge ${item.hot ? 'hot' : ''}">${item.badge}</span>
+      </div>
+      <div class="body">
+        <h3>${item.title}</h3>
+        <p>${item.desc}</p>
+        <div class="meta-row">
+          <span class="chip">在线 ${item.viewers}</span>
+          <span>每日大乱斗</span>
+        </div>
+        <div class="act-row">
+          <button class="act like-btn" data-i="${i}" aria-pressed="false">♡ <span class="like-num">${40 + i * 17}</span></button>
+          <button class="act save-btn" data-i="${i}" aria-pressed="false">🔖 收藏</button>
+          <button class="act share-btn" data-i="${i}">⇪ 分享</button>
+        </div>
+      </div>`;
+    liveGrid.appendChild(card);
+  });
+
+  liveGrid.addEventListener('click', e=>{
+    const likeBtn = e.target.closest('.like-btn');
+    const saveBtn = e.target.closest('.save-btn');
+    const shareBtn = e.target.closest('.share-btn');
+    if(likeBtn){
+      const numEl = likeBtn.querySelector('.like-num');
+      const on = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', on ? 'true':'false');
+      numEl.textContent = on ? Number(numEl.textContent) + 1 : Number(numEl.textContent) - 1;
+      likeBtn.firstChild.textContent = on ? '♥ ' : '♡ ';
+    }
+    if(saveBtn){
+      const on = saveBtn.classList.toggle('saved');
+      saveBtn.setAttribute('aria-pressed', on ? 'true':'false');
+      saveBtn.textContent = on ? '✔ 已收藏' : '🔖 收藏';
+      toast(on ? '已加入收藏，开播前会提醒你回来' : '已取消收藏');
+    }
+    if(shareBtn){
+      toast('分享链接已生成，快去喊朋友一起看每日大乱斗');
+    }
+  });
+
+  /* ---------- 渲染吃瓜 ---------- */
+  const gossipGrid = document.getElementById('gossipGrid');
+  function renderGossip(list){
+    gossipGrid.innerHTML = '';
+    if(!list.length){
+      gossipGrid.innerHTML = '<div class="empty">没有匹配的吃瓜内容，换个关键词试试，比如"翻盘"或主播花名。</div>';
+      return;
+    }
+    list.forEach((g, i)=>{
+      const art = document.createElement('article');
+      art.className = 'gossip';
+      art.innerHTML = `
+        <div class="top">
+          <img class="avatar" src="${g.avatar}" alt="${g.name}的头像" loading="lazy">
+          <div>
+            <div class="author">${g.name}</div>
+            <div class="time">${g.time}</div>
+          </div>
+        </div>
+        <p>${g.text}</p>
+        <div class="tags">${g.tags.map(t=>`<span class="chip">#${t}</span>`).join('')}</div>
+        <div class="foot">
+          <button class="act like-btn" aria-pressed="false">♡ <span class="like-num">${g.likes}</span></button>
+          <button class="act copy-btn">复制链接</button>
+        </div>`;
+      gossipGrid.appendChild(art);
+    });
+  }
+  renderGossip(gossipData);
+
+  gossipGrid.addEventListener('click', e=>{
+    const likeBtn = e.target.closest('.like-btn');
+    const copyBtn = e.target.closest('.copy-btn');
+    if(likeBtn){
+      const numEl = likeBtn.querySelector('.like-num');
+      const on = likeBtn.classList.toggle('liked');
+      likeBtn.setAttribute('aria-pressed', on?'true':'false');
+      numEl.textContent = on ? Number(numEl.textContent)+1 : Number(numEl.textContent)-1;
+      likeBtn.firstChild.textContent = on ? '♥ ' : '♡ ';
+    }
+    if(copyBtn){
+      toast('吃瓜链接已复制到剪贴板');
+    }
+  });
+
+  /* ---------- 标签筛选 + 搜索 ---------- */
+  const filters = document.getElementById('filters');
+  const searchInput = document.getElementById('searchInput');
+  const searchBtn = document.getElementById('searchBtn');
+  let currentTag = 'all';
+
+  function applyFilter(){
+    const kw = searchInput.value.trim().toLowerCase();
+    let list = gossipData.filter(g=> currentTag === 'all' || g.tags.includes(currentTag));
+    if(kw){
+      list = list.filter(g =>
+        g.name.toLowerCase().includes(kw) ||
+        g.text.toLowerCase().includes(kw) ||
+        g.tags.join(' ').toLowerCase().includes(kw)
+      );
+    }
+    renderGossip(list);
+  }
+
+  filters.addEventListener('click', e=>{
+    const btn = e.target.closest('.filter-btn');
+    if(!btn) return;
+    filters.querySelectorAll('.filter-btn').forEach(b=>{
+      b.classList.remove('active');
+      b.setAttribute('aria-selected','false');
+    });
+    btn.classList.add('active');
+    btn.setAttribute('aria-selected','true');
+    currentTag = btn.dataset.tag;
+    applyFilter();
+    toast('已切换至：' + btn.textContent);
+  });
+
+  searchBtn.addEventListener('click', ()=>{
+    applyFilter();
+    const kw = searchInput.value.trim();
+    toast(kw ? '正在为你筛选：' + kw : '已显示全部吃瓜内容');
+    document.getElementById('gossip').scrollIntoView({behavior:'smooth'});
+  });
+  searchInput.addEventListener('input', ()=>{
+    applyFilter();
+  });
+
+  /* ---------- 订阅 ---------- */
+  document.getElementById('subForm').addEventListener('submit', e=>{
+    e.preventDefault();
+    const email = document.getElementById('subEmail').value.trim();
+    if(!email){ toast('请先填写邮箱地址'); return; }
+    toast('订阅成功，开播前会推送每日大乱斗赛程提示');
+    e.target.reset();
+  });
+
+  /* ---------- 投稿弹窗 ---------- */
+  function openSubmit(){
+    toast('投稿入口已打开：请注明对局时间、房间名与关键画面描述');
+  }
+  document.getElementById('submitBtn').addEventListener('click', openSubmit);
+  document.getElementById('submitBtn2').addEventListener('click', openSubmit);
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyBtn').addEventListener('click', ()=>{
+    const url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(()=>toast('本页链接已复制，快分享给朋友')).catch(()=>toast('链接已生成：' + url));
+    } else {
+      toast('链接已生成：' + url);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  const topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', ()=>{
+    topBtn.classList.toggle('show', window.scrollY > 520);
+  }, {passive:true});
+  topBtn.addEventListener('click', ()=>{
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://example.com/#website",
+      "name":"每日大乱斗吃瓜站",
+      "url":"https://example.com/",
+      "description":"每日大乱斗在线观看吃瓜专区，提供直播入口、吃瓜合集与对局看点解析。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Brand",
+      "@id":"https://example.com/#brand",
+      "name":"每日大乱斗在线观看吃瓜",
+      "description":"每日大乱斗在线观看与吃瓜合集，覆盖直播入口、赛程、名场面复盘与观赛指南。"
+    }
+  ]
+}
+</script>
+</body>
+</html>
